@@ -1,0 +1,14 @@
+{
+  "name": "bob-9-gomoku-web-game",
+  "version": "1.0.0",
+  "description": "A directly runnable 15x15 Gomoku web game.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "gomoku",
+    "web-game"
+  ],
+  "license": "MIT"
+}
